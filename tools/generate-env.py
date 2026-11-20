@@ -98,6 +98,7 @@ VARIABLES = [
     ("ADGUARD_AUTO_CREATE_ZONES", "true", None),
     "Docker inventory",
     ("DOCKER_AGENT_HOST_NAME", "docker", "name of the Docker host (LXC) in NetBox"),
+    ("DOCKER_AGENT_ADDRESSES", "", "all IPs of that host, comma separated (default: DOCKER_HOST_IP)"),
     ("DOCKER_AGENT_HOSTS", "", "every Docker host with an agent, comma separated (default: DOCKER_AGENT_HOST_NAME)"),
     ("DOCKER_AGENT_INTERVAL", "3600", "seconds"),
     "MCP server (Claude Code)",

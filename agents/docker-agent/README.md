@@ -17,7 +17,7 @@ Dans Portainer, sur l'environnement de cet hôte : *Stacks > Add stack > Reposit
 | `NETBOX_URL` | `http://192.168.1.13:10000` |
 | `CMDB_TOKEN_DOCKER_AGENT` | même valeur que dans la stack CMDB |
 | `DOCKER_AGENT_HOST_NAME` | nom de la VM dans NetBox |
-| `DOCKER_AGENT_ADDRESSES` | IP de l'hôte (aide au rattachement) |
+| `DOCKER_AGENT_ADDRESSES` | IP(s) de l'hôte, séparées par des virgules (aide au rattachement), ex. `192.168.1.20,10.0.0.20` |
 
 Puis ajouter ce nom à `DOCKER_AGENT_HOSTS` dans la stack CMDB, pour que Zabbix alerte si l'agent cesse de remonter.
 

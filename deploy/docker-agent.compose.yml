@@ -3,7 +3,7 @@
 #   NETBOX_URL=http://192.168.1.13:10000
 #   CMDB_TOKEN_DOCKER_AGENT=<same value as in the CMDB stack>
 #   DOCKER_AGENT_HOST_NAME=<name of this VM in NetBox>
-#   DOCKER_AGENT_ADDRESSES=<IP of this host>
+#   DOCKER_AGENT_ADDRESSES=<IP(s) of this host, comma separated>
 # Add DOCKER_AGENT_HOST_NAME to DOCKER_AGENT_HOSTS in the CMDB stack so Zabbix
 # alerts when this agent stops reporting.
 name: cmdb-docker-agent

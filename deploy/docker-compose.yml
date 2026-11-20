@@ -351,7 +351,8 @@ services:
       NETBOX_URL: http://netbox:8080
       NETBOX_TOKEN: ${CMDB_TOKEN_DOCKER_AGENT:-}
       DOCKER_AGENT_HOST_NAME: ${DOCKER_AGENT_HOST_NAME:-docker}
-      DOCKER_AGENT_ADDRESSES: ${DOCKER_HOST_IP:-}
+      # all IPs of this Docker host, comma separated (helps matching its NetBox VM)
+      DOCKER_AGENT_ADDRESSES: ${DOCKER_AGENT_ADDRESSES:-${DOCKER_HOST_IP:-}}
       DOCKER_AGENT_INTERVAL: ${DOCKER_AGENT_INTERVAL:-3600}
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:ro
